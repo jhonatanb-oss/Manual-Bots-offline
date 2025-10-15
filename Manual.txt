@@ -1,0 +1,14 @@
+Bots Offline
+  
+
+  Offline fisicamente 
+        -Escalar a Robotics
+
+  Online fisicamente pero en device Offline      
+     Verificar si aparece la red
+         si aparece:
+            verificar que la configuración esté correcta
+
+         No aparece la red:
+             Mirar si en el menú de mantenimiento la X está en rojo
+                 
